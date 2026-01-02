@@ -1,0 +1,27 @@
+name: Forge
+
+options:
+  bundleIdPrefix: com.yourname
+
+settings:
+  base:
+    IPHONEOS_DEPLOYMENT_TARGET: "18.0"
+    SWIFT_VERSION: "5.9"
+
+targets:
+  ForgeApp:
+    type: application
+    platform: iOS
+    deploymentTarget: "18.0"
+    sources:
+      - ForgeApp
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.yourname.forge
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+    info:
+      path: ForgeApp/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: Forge
+        UILaunchScreen: {}
